@@ -704,3 +704,8 @@ media.net,8CU12AQ1Y,RESELLER
 media.net,8CU9B72O6,RESELLER
 sharethrough.com,Bc6D1WHS,RESELLER,d53b998a7bd4ecd2
 sharethrough.com,bXzzb1bR,RESELLER,d53b998a7bd4ecd2
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+start.io, 131192070, RESELLER
+undertone.com, 4325, RESELLER
