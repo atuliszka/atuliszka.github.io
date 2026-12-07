@@ -1,14 +1,18 @@
 /* Peasant to King presentation, shared by its landing page and the homepage feature. */
-.home-hero .button > span,
-.ptk-page .button > span { margin-inline-start: .45em; }
+.home-hero .hero-store { display: grid; }
 
-.home-hero .hero-downloads {
-  margin: 14px 0 0;
+.home-hero .hero-store-note {
+  margin: 6px 0 0;
   color: #e6e0ed;
-  font-size: .88rem;
+  font-size: .8rem;
+  line-height: 1.35;
+  text-align: center;
 }
 
-.home-hero .hero-downloads strong { color: var(--gold); }
+.home-hero .hero-store-note strong { color: var(--gold); }
+
+.hero-links { display: flex; flex-wrap: wrap; column-gap: 22px; margin-top: 6px; }
+.hero-links .text-link { margin-top: 0; }
 
 .ptk-page .game-hero {
   position: relative;

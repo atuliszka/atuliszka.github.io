@@ -37,6 +37,17 @@ h2 { margin: 0; font-size: clamp(2rem,4vw,3.2rem); line-height: 1.05; letter-spa
 .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 24px; }
 .button,.store-button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 11px 19px; border: 1px solid var(--accent); border-radius: 12px; color: #201729; background: var(--accent); font-size: .93rem; font-weight: 800; line-height: 1.4; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.18); transition: transform .2s ease,filter .2s ease; }
 .button.secondary { border-color: var(--accent); color: var(--accent); background: rgba(16,13,31,.65); }
+:is(.button, .store-button)[data-device] { gap: 8px; }
+:is(.button, .store-button)[data-device]::before {
+  content: "";
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+  background-color: currentColor;
+  mask: var(--store-icon) center / contain no-repeat;
+}
+[data-device="Android"] { --store-icon: url("store-google-play.svg"); }
+[data-device="iOS"] { --store-icon: url("store-app-store.svg"); }
 .button:hover,.store-button:hover { transform: translateY(-2px); filter: brightness(1.08); }
 .text-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 12px; color: var(--accent); font-size: .92rem; font-weight: 800; text-decoration: none; }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }

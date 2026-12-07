@@ -71,9 +71,10 @@
       bar.hidden = true;
       links.forEach((source) => {
         const link = source.cloneNode(true);
+        const label = source.dataset.device || source.dataset.platform;
         link.dataset.placement = 'sticky';
-        link.textContent = source.dataset.platform;
-        link.setAttribute('aria-label', `Get ${document.body.dataset.game} on ${source.dataset.platform}`);
+        link.textContent = label;
+        link.setAttribute('aria-label', `Get ${document.body.dataset.game} on ${label}`);
         bar.append(link);
       });
       document.body.append(bar);
