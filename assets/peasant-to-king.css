@@ -1,0 +1,107 @@
+/* Peasant to King presentation, shared by its landing page and the homepage feature. */
+.home-hero .button > span,
+.ptk-page .button > span { margin-inline-start: .45em; }
+
+.home-hero .hero-downloads {
+  margin: 14px 0 0;
+  color: #e6e0ed;
+  font-size: .88rem;
+}
+
+.home-hero .hero-downloads strong { color: var(--gold); }
+
+.ptk-page .game-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #100d1f;
+}
+
+.ptk-page .game-hero-art,
+.ptk-page .game-hero::before {
+  position: absolute;
+  inset: 0;
+}
+
+.ptk-page .game-hero-art { z-index: -2; }
+
+.ptk-page .game-hero-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.ptk-page .game-hero::before {
+  z-index: -1;
+  content: "";
+  background:
+    linear-gradient(0deg,#100d1f,transparent 35%),
+    linear-gradient(90deg,rgba(16,13,31,.96),rgba(16,13,31,.85) 41%,rgba(16,13,31,.25) 76%);
+}
+
+.ptk-page .hero-inner { padding-bottom: 52px; }
+.ptk-page h1 span { color: var(--gold); }
+.ptk-page .hero-lead { max-width: 24ch; font-size: clamp(1.2rem,2.4vw,1.55rem); line-height: 1.4; }
+.ptk-page .hero-detail { max-width: 42ch; margin: 12px 0 0; color: #e6e0ed; line-height: 1.6; }
+
+.home-hero .trailer-play,
+.ptk-page .trailer-play {
+  padding-bottom: 92px;
+  background: linear-gradient(180deg,rgba(9,7,19,.17),rgba(9,7,19,.36) 55%,rgba(9,7,19,.1));
+}
+
+.home-hero .trailer-facade:focus-visible,
+.ptk-page .trailer-facade:focus-visible { outline-offset: -4px; }
+
+.ptk-page .gallery-head {
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.ptk-page .gallery-head p { font-size: .9rem; }
+.ptk-page .screenshots { align-items: start; gap: 20px; }
+
+.ptk-page .screenshot figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: .87rem;
+  font-weight: 700;
+}
+
+.ptk-page .screenshot-link:hover { border-color: var(--gold); }
+
+.ptk-page .feature-card {
+  border-radius: 14px;
+  border-top: 2px solid #ffd65c65;
+  background: linear-gradient(165deg,#262038,#171226);
+}
+
+.ptk-page .feature-card p { clear: none; }
+
+.ptk-page .compact-facts {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.ptk-page .fact a { text-underline-offset: .22em; }
+.ptk-page .fact a:hover { color: var(--gold); }
+
+@media (max-width: 760px) {
+  .ptk-page .game-hero-art,
+  .ptk-page .game-hero::before { height: min(100%,620px); }
+  .ptk-page .game-hero-art img { object-position: 64% center; }
+
+  .ptk-page .game-hero::before {
+    background: linear-gradient(180deg,rgba(16,13,31,.91),rgba(16,13,31,.81) 50%,#100d1f 100%);
+  }
+
+  .ptk-page .hero-inner { padding-bottom: 28px; }
+  .ptk-page .gallery-head { align-items: start; gap: 9px; margin-bottom: 12px; }
+  .ptk-page .screenshots { gap: 14px; }
+}
+
+@media (min-width: 375px) and (max-width: 760px) {
+  .ptk-page .game-hero .hero-actions .button { flex: 0 1 auto; padding-inline: 13px; }
+}
