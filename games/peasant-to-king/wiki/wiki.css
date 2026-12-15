@@ -1,0 +1,149 @@
+html { scroll-behavior: auto; }
+body { color-scheme: dark; }
+.site-header { position: sticky; }
+.brand, h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+a { text-underline-offset: .22em; }
+.banner {
+  position: relative;
+  isolation: isolate;
+  background: #19132d;
+  border-bottom: 1px solid #ffd65c50;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, transparent 10%, #19132d33 30%, #19132df5 62%, #19132d 78%),
+    url("../../../assets/press/peasant-to-king/previews/hero-1280.webp") left 42% / max(76%, 880px) auto no-repeat;
+  transform: scaleX(-1);
+}
+.banner .shell { padding-block: clamp(2rem,4vw,3.5rem); }
+h1 { font-size: clamp(2.4rem,4.6vw,4rem); line-height: 1.08; }
+h1 span, h2 svg, #articles a, .popular span { color: var(--gold); }
+search {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  width: min(34rem, 58%);
+  margin-top: 1.5rem;
+  padding-inline: 1rem;
+  background: #fcfaff;
+  border-radius: .75rem;
+  color: #413854;
+  box-shadow: 0 5px 20px #0003;
+}
+search svg { width: 1.35rem; }
+search:focus-within { outline: 3px solid var(--gold); outline-offset: 3px; }
+input, button { font: inherit; background: none; border: 0; padding: 0; color: #241e31; }
+input { width: 100%; min-width: 0; height: 3.35rem; outline: none; }
+input::placeholder { color: #675e77; }
+input::-webkit-search-cancel-button { display: none; }
+button { cursor: pointer; min-height: 44px; font-size: .9rem; font-weight: 700; }
+button:focus-visible { outline-color: #413854; outline-offset: 0; }
+.popular { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-top: .65rem; font-size: .88rem; font-weight: 650; text-shadow: 0 1px 4px #000; }
+.popular span { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.popular a { padding-block: .55rem; text-decoration-color: #ffffff60; }
+.popular a:hover, .contents a:hover { color: var(--gold); }
+.layout { display: grid; grid-template-columns: 15.75rem minmax(0,1fr); align-items: start; gap: clamp(2rem,5vw,5rem); padding-block: 2.75rem 4rem; }
+.contents { position: sticky; top: 6rem; padding-right: 1.25rem; border-right: 1px solid var(--line); }
+.contents[hidden] + #articles { grid-column: 1 / -1; width: min(100%, 50rem); }
+.contents .eyebrow { margin: .4rem 0 1rem .75rem; }
+.contents a { display: flex; align-items: center; min-height: 46px; padding: .6rem .75rem; color: var(--muted); text-decoration: none; font-size: .93rem; font-weight: 600; border-radius: .45rem; }
+.contents a[aria-current] { color: var(--gold); background: #ffd65c12; box-shadow: inset 3px 0 var(--gold); }
+.contents .back { margin-top: 1.5rem; font-size: .83rem; }
+#results { margin: 0; color: var(--muted); }
+#results:not(:empty) { margin-bottom: 1.25rem; }
+section { margin-bottom: 2.5rem; }
+h2 { display: flex; align-items: center; gap: .65rem; margin-bottom: 1rem; font-size: clamp(1.45rem,2.4vw,1.9rem); line-height: 1.16; letter-spacing: -.035em; }
+h2 svg { width: 2rem; height: 2rem; stroke-width: 1.8; }
+details { background: #1a162c; border: 1px solid var(--line); color: #d7d1e4; line-height: 1.65; }
+details + details { border-top: 0; }
+details:first-of-type, details.first { border-radius: .85rem .85rem 0 0; border-top: 1px solid var(--line); scroll-margin-top: 3.25rem; }
+details:last-of-type, details.last { border-bottom-left-radius: .85rem; border-bottom-right-radius: .85rem; }
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.1rem 1.35rem;
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "";
+  flex: none;
+  width: .5rem;
+  height: .5rem;
+  margin: -.25rem .25rem 0 0;
+  border: solid var(--gold);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+summary:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
+details[open] { background: #211b36; }
+details[open] summary::after { transform: rotate(225deg); margin-top: .25rem; }
+details[open] summary, summary:hover { color: var(--gold); }
+details > :not(summary) { margin: 0 1.35rem 1rem; max-width: 70ch; }
+strong, #articles a:hover { color: var(--ink); }
+ol, ul { padding-left: 1.35rem; }
+li + li { margin-top: .5rem; }
+li::marker { color: var(--gold); font-weight: 700; }
+table { border-collapse: collapse; font-size: .95rem; }
+caption { text-align: left; color: var(--ink); font-weight: 700; }
+th, td { padding: .5rem 1rem; border-bottom: 1px solid var(--line); text-align: right; }
+th:first-child { padding-left: 0; text-align: left; }
+td:last-child { color: var(--gold); }
+details .permalink { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-block: -.35rem .5rem; font-size: .85rem; font-weight: 650; text-decoration: none; }
+.permalink:hover { text-decoration: underline; }
+aside { padding: 1.5rem; border-left: 3px solid var(--gold); background: #ffffff06; }
+aside h2 { font-size: 1.4rem; margin: 0; }
+aside p { margin: .6rem 0 0; color: var(--muted); line-height: 1.6; }
+aside .text-link { margin-top: .25rem; }
+footer { border-top: 1px solid var(--line); }
+
+@media (max-height: 550px) {
+  .contents { position: static; }
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0,1fr); gap: 1.75rem; padding-block: 1.5rem 2.5rem; }
+  .contents { position: static; display: grid; grid-template-columns: repeat(2,1fr); border: 0; padding: 0; gap: .25rem .5rem; }
+  .contents .eyebrow { grid-column: 1 / -1; margin: 0 0 .25rem; }
+  .contents a, .contents a[aria-current] { padding: .5rem .65rem; font-size: .86rem; background: #ffffff08; box-shadow: none; color: var(--ink); }
+  .contents .back { display: none; }
+  .banner::before {
+    background: linear-gradient(90deg,#19132d42,#19132df2 78%),
+      url("../../../assets/press/peasant-to-king/previews/hero-768.webp") left 42% / cover;
+  }
+  search { width: min(100%,34rem); }
+}
+@media (max-width: 580px) {
+  .header-inner { gap: .3rem; }
+  .header-nav { font-size: .8rem; gap: .25rem; }
+  .header-nav a { padding-inline: .5rem; }
+  .brand { gap: .45rem; font-size: .95rem; }
+  .brand img { width: 32px; height: 32px; }
+  .banner .shell { padding-block: 2rem 1.2rem; }
+  .banner::before { background-image: linear-gradient(0deg,#19132d 1%,#19132d9c 95%),url("../../../assets/press/peasant-to-king/previews/hero-768.webp"); }
+  h1 { font-size: clamp(1.8rem,8.7vw,2.7rem); }
+  search { margin-top: 1.15rem; }
+  input { height: 3.1rem; }
+  .popular { font-size: .83rem; gap: 0 .85rem; }
+  section { margin-bottom: 2rem; }
+  h2 { gap: .5rem; }
+  h2 svg, h2 img { width: 26px; height: 26px; }
+  summary { padding: 1rem; gap: .75rem; }
+  details > :not(summary) { margin-inline: 1rem; }
+  table { font-size: .85rem; line-height: 1.4; }
+  th, td { padding-inline: .35rem; }
+  aside { padding: 1rem; }
+}
+@media (max-width: 370px) {
+  .brand img { display: none; }
+  .contents a { font-size: .8rem; }
+}
