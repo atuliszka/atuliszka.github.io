@@ -91,6 +91,41 @@ details[open] summary::after { transform: rotate(225deg); margin-top: .25rem; }
 details[open] summary, summary:hover { color: var(--gold); }
 details > :not(summary) { margin: 0 1.35rem 1rem; max-width: 70ch; }
 strong, #articles a:hover { color: var(--ink); }
+
+/* Keep amounts, labels and decorative icons together. Original game PNGs
+   have different transparent margins, so scale each within the same box. */
+[data-icon] { white-space: nowrap; }
+[data-icon]::after {
+  content: "";
+  display: inline-block;
+  width: 1.4em;
+  height: 1.4em;
+  margin-left: .2em;
+  vertical-align: -.35em;
+  background: center / contain no-repeat;
+}
+[data-icon="copper"]::after { background-image: url("icons/copper.png"); background-size: 148% auto; }
+[data-icon="wheat"]::after { background-image: url("icons/wheat.png"); background-size: 88% auto; }
+[data-icon="potatoes"]::after { background-image: url("icons/potatoes.png"); background-size: 116% auto; }
+[data-icon="pickaxe"]::after { background-image: url("icons/pickaxe.png"); background-size: 137% auto; }
+[data-icon="hammer"]::after { background-image: url("icons/hammer.png"); background-size: 173% auto; }
+[data-icon="swordsman"]::after { background-image: url("icons/swordsman.png"); background-size: 82% auto; }
+[data-icon="fertilizer"]::after { background-image: url("icons/fertilizer.png"); background-size: 106% auto; }
+[data-icon="sword"]::after { background-image: url("icons/sword.png"); background-size: 175% auto; }
+[data-icon="supporter"]::after { background-image: url("icons/supporter.png"); background-size: 100% auto; }
+[data-icon="cocoa"]::after { background-image: url("icons/cocoa.png"); background-size: 155% auto; }
+[data-icon="writ"]::after { background-image: url("icons/writ.png"); background-size: 120% auto; }
+[data-icon="lumber"]::after { background-image: url("icons/lumber.png"); background-size: 94% auto; }
+[data-icon="coal"]::after { background-image: url("icons/coal.png"); background-size: 161% auto; }
+[data-icon="iron"]::after { background-image: url("icons/iron.png"); background-size: 155% auto; }
+[data-icon="spear"]::after { background-image: url("icons/spear.png"); background-size: 77% auto; }
+[data-icon="crossbow"]::after { background-image: url("icons/crossbow.png"); background-size: 109% auto; }
+[data-icon="spearman"]::after { background-image: url("icons/spearman.png"); background-size: 82% auto; }
+[data-icon="crossbowman"]::after { background-image: url("icons/crossbowman.png"); background-size: 88% auto; }
+[data-icon="beacon"]::after { background-image: url("icons/beacon.png"); background-size: 123% auto; }
+[data-icon="bandit"]::after { background-image: url("icons/bandit.png"); background-size: 84% auto; }
+[data-icon="furnace"]::after { background-image: url("icons/furnace.png"); background-size: 112% auto; }
+
 ol, ul { padding-left: 1.35rem; }
 li + li { margin-top: .5rem; }
 li::marker { color: var(--gold); font-weight: 700; }
