@@ -11,15 +11,8 @@
   }
 
   const answers = [...document.querySelectorAll('details')].map(element => {
-    const title = element.querySelector('summary').textContent;
     const section = element.closest('section').querySelector('h2').textContent;
     const tokens = words([section, element.textContent, element.dataset.keywords].join(' '));
-    const link = document.createElement('a');
-    link.className = 'permalink';
-    link.href = '#' + element.id;
-    link.textContent = 'Link to this answer';
-    link.setAttribute('aria-label', 'Link to answer for ' + title);
-    element.append(link);
     return {element, tokens};
   });
 

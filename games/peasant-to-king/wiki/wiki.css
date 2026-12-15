@@ -99,8 +99,6 @@ caption { text-align: left; color: var(--ink); font-weight: 700; }
 th, td { padding: .5rem 1rem; border-bottom: 1px solid var(--line); text-align: right; }
 th:first-child { padding-left: 0; text-align: left; }
 td:last-child { color: var(--gold); }
-details .permalink { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-block: -.35rem .5rem; font-size: .85rem; font-weight: 650; text-decoration: none; }
-.permalink:hover { text-decoration: underline; }
 aside { padding: 1.5rem; border-left: 3px solid var(--gold); background: #ffffff06; }
 aside h2 { font-size: 1.4rem; margin: 0; }
 aside p { margin: .6rem 0 0; color: var(--muted); line-height: 1.6; }
