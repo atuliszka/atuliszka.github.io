@@ -105,6 +105,10 @@ strong, #articles a:hover { color: var(--ink); }
   background: center / contain no-repeat;
 }
 [data-icon="copper"]::after { background-image: url("icons/copper.png"); background-size: 148% auto; }
+[data-icon="gold"]::after { background-image: url("icons/gold.png"); background-size: 148% auto; }
+[data-icon="silver"]::after { background-image: url("icons/silver.png"); background-size: 148% auto; }
+[data-icon="ship"]::after { background-image: url("icons/ship.png"); background-size: 58% auto; }
+[data-icon="wheelbarrow"]::after { background-image: url("icons/wheelbarrow.png"); background-size: 98% auto; }
 [data-icon="wheat"]::after { background-image: url("icons/wheat.png"); background-size: 88% auto; }
 [data-icon="potatoes"]::after { background-image: url("icons/potatoes.png"); background-size: 116% auto; }
 [data-icon="pickaxe"]::after { background-image: url("icons/pickaxe.png"); background-size: 137% auto; }
