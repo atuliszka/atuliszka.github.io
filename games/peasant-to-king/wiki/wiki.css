@@ -104,6 +104,20 @@ strong, #articles a:hover { color: var(--ink); }
   vertical-align: -.35em;
   background: center / contain no-repeat;
 }
+/* Keep icon-only resource names readable by screen readers and wiki search. */
+[data-icon][title] > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+[data-icon][title]::after {
+  width: 1.62em;
+  height: 1.62em;
+  margin-inline: .06em;
+  vertical-align: -.46em;
+}
 [data-icon="copper"]::after { background-image: url("icons/copper.png"); background-size: 148% auto; }
 [data-icon="gold"]::after { background-image: url("icons/gold.png"); background-size: 148% auto; }
 [data-icon="silver"]::after { background-image: url("icons/silver.png"); background-size: 148% auto; }
