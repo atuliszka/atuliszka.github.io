@@ -135,7 +135,9 @@ strong, #articles a:hover { color: var(--ink); }
 [data-icon="writ"]::after { background-image: url("icons/writ.png"); background-size: 120% auto; }
 [data-icon="lumber"]::after { background-image: url("icons/lumber.png"); background-size: 94% auto; }
 [data-icon="coal"]::after { background-image: url("icons/coal.png"); background-size: 161% auto; }
+[data-icon="ore"]::after { background-image: url("icons/ironore.png"); background-size: 170% auto; }
 [data-icon="iron"]::after { background-image: url("icons/iron.png"); background-size: 155% auto; }
+[data-icon="bread"]::after { background-image: url("icons/bread.png"); background-size: 98% auto; }
 [data-icon="spear"]::after { background-image: url("icons/spear.png"); background-size: 77% auto; }
 [data-icon="crossbow"]::after { background-image: url("icons/crossbow.png"); background-size: 109% auto; }
 [data-icon="spearman"]::after { background-image: url("icons/spearman.png"); background-size: 82% auto; }
